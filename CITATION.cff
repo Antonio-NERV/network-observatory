@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the archived version and specify the component used."
 title: "Network Observatory: Eleven studies of AI streaming and network reliability on macOS"
 type: software
+doi: "10.5281/zenodo.25657153"
 version: "1.1.0"
 date-released: 2026-12-26
 authors:

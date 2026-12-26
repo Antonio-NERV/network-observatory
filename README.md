@@ -2,7 +2,7 @@
 
 **English** · [简体中文](README.zh-CN.md) · [Version 1.1.0](https://github.com/Antonio-NERV/network-observatory/releases/tag/v1.1.0) · [Results](results.json) · [Citation](CITATION.cff)
 
-[v1.0.0 · DOI 10.5281/zenodo.25653143](https://doi.org/10.5281/zenodo.25653143) · [Browse 18 tables on Hugging Face](https://huggingface.co/datasets/Antonio-Nerv/network-observatory)
+[DOI 10.5281/zenodo.25657153](https://doi.org/10.5281/zenodo.25657153) · [v1.0.0 · DOI 10.5281/zenodo.25653143](https://doi.org/10.5281/zenodo.25653143) · [Browse 18 tables on Hugging Face](https://huggingface.co/datasets/Antonio-Nerv/network-observatory)
 
 **How long does it take to see the first words of an AI response?** In 668 eligible calls, 233 streams produced a data line within two seconds. None delivered nonempty answer text that early. The median gap within a call was **1.811 seconds**. For a useful latency measure, record both events and check whether the stream finishes.
 

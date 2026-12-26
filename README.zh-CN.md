@@ -2,7 +2,7 @@
 
 [English](README.md) · **简体中文** · [下载 v1.1.0](https://github.com/Antonio-NERV/network-observatory/releases/tag/v1.1.0) · [复算结果](results.json) · [引用信息](CITATION.cff)
 
-[v1.0.0 · DOI 10.5281/zenodo.25653143](https://doi.org/10.5281/zenodo.25653143) · [在 Hugging Face 浏览 18 张表](https://huggingface.co/datasets/Antonio-Nerv/network-observatory)
+[DOI 10.5281/zenodo.25657153](https://doi.org/10.5281/zenodo.25657153) · [v1.0.0 · DOI 10.5281/zenodo.25653143](https://doi.org/10.5281/zenodo.25653143) · [在 Hugging Face 浏览 18 张表](https://huggingface.co/datasets/Antonio-Nerv/network-observatory)
 
 **AI 开始响应后，还要等多久才能收到第一个字？** 668 次符合条件的调用中，233 次在两秒内收到了流式数据行，收到非空文本的却是 0 次。逐笔计算，两者的间隔中位数为 **1.811 秒**。评估等待体验时，建议同时记录首事件、首文本和最终完成状态。这里没有测量屏幕绘制时间。
 
