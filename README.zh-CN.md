@@ -1,6 +1,6 @@
 # Network Observatory · 单机网络观测研究集
 
-[English](README.md) · **简体中文** · [下载 v1.1.0](https://github.com/Antonio-NERV/network-observatory/releases/tag/v1.1.0) · [复算结果](results.json) · [引用信息](CITATION.cff)
+[English](README.md) · **简体中文** · [下载 v1.1.0](https://github.com/Antonio-NERV/network-observatory/releases/tag/v1.1.0) · [复算结果](results.json) · [引用信息](CITATION.cff) · [项目索引](#研究项目索引)
 
 [DOI 10.5281/zenodo.25657153](https://doi.org/10.5281/zenodo.25657153) · [v1.0.0 · DOI 10.5281/zenodo.25653143](https://doi.org/10.5281/zenodo.25653143) · [在 Hugging Face 浏览 18 张表](https://huggingface.co/datasets/Antonio-Nerv/network-observatory)
 
@@ -50,3 +50,17 @@ python3 -B plot.py
 - 公开表格支持复算统计结果。无法独立还原私有日志提取、原始时钟对齐和现场网络条件。相邻观测可能共享连接、故障或服务器。研究未经同行评审。
 - 排除原始日志、绝对观测时间、网络地址、订阅链接、口令、请求内容、原始配置名和本地路径。代号仅在各专题内有效。持有原始记录的人仍可能通过相对时间和罕见模式匹配样本。发布账号公开可见。
 - 原创脚本、说明和公开表格采用 [MIT 许可](LICENSE)。引用时请注明 **Network Observatory（2026），Network Observatory: Eleven studies of AI streaming and network reliability on macOS，v1.1.0** 以及具体专题和表名。Network Observatory 为项目署名。OpenAI Codex 协助处理数据、编写代码、核验、绘图、撰稿和翻译。
+
+## 研究项目索引
+
+点击项目名查看代码，数据链接固定到本次提交。引用时请选择实际使用的版本，并注明表名。
+
+| 项目 | 适用问题 | 数据版本 | 引用 |
+|---|---|---|---|
+| [网络观测研究集](https://github.com/Antonio-NERV/network-observatory/blob/main/README.zh-CN.md) | 11 个专题、18 张表 | [数据表](https://huggingface.co/datasets/Antonio-Nerv/network-observatory/tree/0a3363a66808ed69cc5e66ae92e5d826b3cd6cf9) | [10.5281/zenodo.25657153](https://doi.org/10.5281/zenodo.25657153) |
+| [Shadowrocket 连接数平台现象](https://github.com/Antonio-NERV/shadowrocket-tcp-plateau/blob/main/README.zh-CN.md) | 套接字快照与较早的突发事件 | [数据表](https://huggingface.co/datasets/Antonio-Nerv/shadowrocket-tcp-plateau/tree/4a97d417cc1ead3fd1031d23221b1c3eb884d39f) | [10.5281/zenodo.25651829](https://doi.org/10.5281/zenodo.25651829) |
+| [AI 编程网络测量](https://github.com/Antonio-NERV/ai-coding-network-bench/blob/main/README.zh-CN.md) | 上传超时与首文本计时覆盖率 | [数据表](https://huggingface.co/datasets/Antonio-Nerv/ai-coding-network-bench/tree/48fbca543b367f9183245ae8237208fae3293cfe) | [10.5281/zenodo.25657158](https://doi.org/10.5281/zenodo.25657158) |
+| [智能体网络故障案例库](https://github.com/Antonio-NERV/agent-network-incidents/blob/main/README.zh-CN.md) | 五次历史事件和一项断流对照 | [数据表](https://huggingface.co/datasets/Antonio-Nerv/agent-network-incidents/tree/23790a9066418b3bc301979c708243be962e4c39) | [10.5281/zenodo.25657155](https://doi.org/10.5281/zenodo.25657155) |
+| [macOS 多任务内存工具](https://github.com/Antonio-NERV/macos-memory-guard/blob/main/README.zh-CN.md) | 内存压力建议与模拟测试 | 内置合成样例 | [10.5281/zenodo.25657160](https://doi.org/10.5281/zenodo.25657160) |
+
+**跨项目复用。** 突发专题与 Shadowrocket 案例共享部分记录。事故库 B1、B2 使用同机协议表中的 31 轮，其中第 884 轮未进入本研究的主路由子集。基准项目的分层计数也有重叠。不能把这些表的行数相加当作独立样本。

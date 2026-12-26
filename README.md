@@ -1,6 +1,6 @@
 # Network Observatory
 
-**English** · [简体中文](README.zh-CN.md) · [Version 1.1.0](https://github.com/Antonio-NERV/network-observatory/releases/tag/v1.1.0) · [Results](results.json) · [Citation](CITATION.cff)
+**English** · [简体中文](README.zh-CN.md) · [Version 1.1.0](https://github.com/Antonio-NERV/network-observatory/releases/tag/v1.1.0) · [Results](results.json) · [Citation](CITATION.cff) · [Project index](#project-index)
 
 [DOI 10.5281/zenodo.25657153](https://doi.org/10.5281/zenodo.25657153) · [v1.0.0 · DOI 10.5281/zenodo.25653143](https://doi.org/10.5281/zenodo.25653143) · [Browse 18 tables on Hugging Face](https://huggingface.co/datasets/Antonio-Nerv/network-observatory)
 
@@ -50,3 +50,17 @@ The first command runs all eleven analyses and checks table shapes, counts and s
 - Calculations can be reproduced from the published tables. Private-log extraction, original clock alignment and live conditions cannot be reconstructed. The findings have not been peer reviewed. Neighbouring observations may share a connection, failure or server.
 - Raw logs, exact wall times, network addresses, subscription links, credentials, request content, profile names and local paths are excluded. Codes are local to each study. Relative timing and rare patterns could still be matched against original records. The publishing accounts are public.
 - [MIT license](LICENSE) for the original code, documentation and released tables. Cite **Network Observatory (2026), Network Observatory: Eleven studies of AI streaming and network reliability on macOS, v1.1.0**, with the study and table used. Network Observatory is a project pseudonym. OpenAI Codex assisted with data preparation, code, checks, graphics, writing and translation.
+
+## Project index
+
+Project names link to code. The data links pin the exact Hub revisions. Cite the version and table you use.
+
+| Project | Focus | Data revision | Citation |
+|---|---|---|---|
+| [Network Observatory](https://github.com/Antonio-NERV/network-observatory) | 11 studies · 18 tables | [Tables](https://huggingface.co/datasets/Antonio-Nerv/network-observatory/tree/0a3363a66808ed69cc5e66ae92e5d826b3cd6cf9) | [10.5281/zenodo.25657153](https://doi.org/10.5281/zenodo.25657153) |
+| [Shadowrocket TCP plateau](https://github.com/Antonio-NERV/shadowrocket-tcp-plateau) | Socket snapshots and a separate incident | [Tables](https://huggingface.co/datasets/Antonio-Nerv/shadowrocket-tcp-plateau/tree/4a97d417cc1ead3fd1031d23221b1c3eb884d39f) | [10.5281/zenodo.25651829](https://doi.org/10.5281/zenodo.25651829) |
+| [AI Coding Network Bench](https://github.com/Antonio-NERV/ai-coding-network-bench) | Uploads and timing coverage | [Tables](https://huggingface.co/datasets/Antonio-Nerv/ai-coding-network-bench/tree/48fbca543b367f9183245ae8237208fae3293cfe) | [10.5281/zenodo.25657158](https://doi.org/10.5281/zenodo.25657158) |
+| [Agent Network Incidents](https://github.com/Antonio-NERV/agent-network-incidents) | Five cases and one comparison | [Tables](https://huggingface.co/datasets/Antonio-Nerv/agent-network-incidents/tree/23790a9066418b3bc301979c708243be962e4c39) | [10.5281/zenodo.25657155](https://doi.org/10.5281/zenodo.25657155) |
+| [macOS Memory Guard](https://github.com/Antonio-NERV/macos-memory-guard) | Advisory logic and simulated tests | Bundled synthetic examples | [10.5281/zenodo.25657160](https://doi.org/10.5281/zenodo.25657160) |
+
+**Shared observations.** The burst analysis overlaps the Shadowrocket case. Incident windows B1 and B2 reuse 31 protocol rounds, including round 884 outside the main-route subset here. The benchmark includes overlapping cohorts. Row counts across tables are not an independent sample size.
