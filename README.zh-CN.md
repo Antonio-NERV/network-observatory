@@ -2,6 +2,8 @@
 
 [English](README.md) · **简体中文** · [下载 v1.0.0](https://github.com/Antonio-NERV/network-observatory/releases/tag/v1.0.0) · [复算结果](results.json) · [引用信息](CITATION.cff)
 
+[DOI 10.5281/zenodo.25653143](https://doi.org/10.5281/zenodo.25653143) · [在 Hugging Face 浏览 15 张表](https://huggingface.co/datasets/Antonio-Nerv/network-observatory)
+
 **AI 开始响应后，还要等多久才能收到第一个字？** 668 次符合条件的调用中，233 次在两秒内收到了流式数据行，收到非空文本的却是 0 次。逐笔计算，两者的间隔中位数为 **1.811 秒**。评估等待体验时，建议同时记录首事件、首文本和最终完成状态。这里没有测量屏幕绘制时间。
 
 九项研究来自同一台 Mac 在不同时段的记录。每个专题均含双语说明、字段定义、脱敏表格与离线 Python 脚本。本次整理没有发起新的网络实验。
