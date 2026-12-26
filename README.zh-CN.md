@@ -1,12 +1,14 @@
 # Network Observatory · 单机网络观测研究集
 
-[English](README.md) · **简体中文** · [下载 v1.0.0](https://github.com/Antonio-NERV/network-observatory/releases/tag/v1.0.0) · [复算结果](results.json) · [引用信息](CITATION.cff)
+[English](README.md) · **简体中文** · [下载 v1.1.0](https://github.com/Antonio-NERV/network-observatory/releases/tag/v1.1.0) · [复算结果](results.json) · [引用信息](CITATION.cff)
 
-[DOI 10.5281/zenodo.25653143](https://doi.org/10.5281/zenodo.25653143) · [在 Hugging Face 浏览 15 张表](https://huggingface.co/datasets/Antonio-Nerv/network-observatory)
+[v1.0.0 · DOI 10.5281/zenodo.25653143](https://doi.org/10.5281/zenodo.25653143) · [在 Hugging Face 浏览 18 张表](https://huggingface.co/datasets/Antonio-Nerv/network-observatory)
 
 **AI 开始响应后，还要等多久才能收到第一个字？** 668 次符合条件的调用中，233 次在两秒内收到了流式数据行，收到非空文本的却是 0 次。逐笔计算，两者的间隔中位数为 **1.811 秒**。评估等待体验时，建议同时记录首事件、首文本和最终完成状态。这里没有测量屏幕绘制时间。
 
-九项研究来自同一台 Mac 在不同时段的记录。每个专题均含双语说明、字段定义、脱敏表格与离线 Python 脚本。本次整理没有发起新的网络实验。
+十一项研究来自同一台 Mac 在不同时段的记录。每个专题均含双语说明、字段定义、脱敏表格与离线 Python 脚本。本次整理没有发起新的网络实验。
+
+**v1.1 新增**　保留 v1.0 的 15 张表，新增[独立 DNS 批次](studies/dns/followup.csv)、[同连接传输](studies/transfer/)和[监控缺测](studies/telemetry/)。后续 20 对 DNS 测量中，直接传域名有 19 对更早收到响应，仅 4 对返回 HTTP 200。两个 DNS 批次单独计算。
 
 ![四项对照，分别展示两秒内收到的内容、选线建议变化、慢流数量及入口组的集中失败。](figures/overview.svg)
 
@@ -23,6 +25,8 @@
 | [07 · 网关错误](studies/diagnostics/) | 一次事故中，本地 502 有 9/21 记录了上游 200。另一天的 4,260 条 HTTP 200 中有 12 条应用错误。 | 事故统计包含重试。日汇总只覆盖部分有效配对计时。 |
 | [08 · Magpie 路由](studies/routing/) | 本地模拟中，旧流仍在 A 时，新的组请求已经通过 B 完成。 | 六步摘要转录。脚本只能核对摘要是否自洽。 |
 | [09 · 监控内存](studies/monitor/) | 隐藏约 130 秒后，LinkScope 旧版与新版的相关进程合计占用为 363.16 与 185.21 MiB。 | 各测一轮。进程退出和内存回收也会影响结果。 |
+| [10 · 同连接传输](studies/transfer/) | 8 条连接中，7 条的末块传输速率高于首块。 | 阶段顺序固定，两种内层协议共用外层路径。 |
+| [11 · 监控缺测](studies/telemetry/) | 430 条进程记录全部缺少精确的文件描述符计数，另一次检查中两种读数均为 380。 | 两份摘要，无法估计长期告警漏报率。 |
 
 ### 823、195 和 510 各指什么
 
@@ -39,10 +43,10 @@ python3 -B studies/bursts/analyze.py
 python3 -B plot.py
 ```
 
-第一条命令执行九项分析并检查各表结构、行数和关键结果。第二条输出全部结果。第三条单独查看突发专题及其敏感性分析。只有最后一条会重新生成[概览图](figures/overview.svg)。[校验清单](SHA256SUMS)覆盖数据、脚本、概览图和结果。15 张表共 17,454 行，其中包括分组汇总，不能把各行相加当作独立样本数。
+第一条命令执行十一项分析并检查各表结构、行数和关键结果。第二条输出全部结果。第三条单独查看突发专题及其敏感性分析。只有最后一条会重新生成[概览图](figures/overview.svg)。[校验清单](SHA256SUMS)覆盖数据、脚本、概览图和结果。18 张表共 17,500 行，其中包括分组汇总，不能把各行相加当作独立样本数。
 
 ## 复用与隐私
 
 - 公开表格支持复算统计结果。无法独立还原私有日志提取、原始时钟对齐和现场网络条件。相邻观测可能共享连接、故障或服务器。研究未经同行评审。
 - 排除原始日志、绝对观测时间、网络地址、订阅链接、口令、请求内容、原始配置名和本地路径。代号仅在各专题内有效。持有原始记录的人仍可能通过相对时间和罕见模式匹配样本。发布账号公开可见。
-- 原创脚本、说明和公开表格采用 [MIT 许可](LICENSE)。引用时请注明 **Network Observatory（2026），Network Observatory: Nine studies of AI streaming and network reliability on macOS，v1.0.0** 以及具体专题和表名。Network Observatory 为项目署名。OpenAI Codex 协助处理数据、编写代码、核验、绘图、撰稿和翻译。
+- 原创脚本、说明和公开表格采用 [MIT 许可](LICENSE)。引用时请注明 **Network Observatory（2026），Network Observatory: Eleven studies of AI streaming and network reliability on macOS，v1.1.0** 以及具体专题和表名。Network Observatory 为项目署名。OpenAI Codex 协助处理数据、编写代码、核验、绘图、撰稿和翻译。

@@ -1,10 +1,24 @@
 {
-  "title": "Network Observatory: Nine studies of AI streaming and network reliability on macOS",
+  "title": "Network Observatory: Eleven studies of AI streaming and network reliability on macOS",
   "upload_type": "software",
-  "creators": [{"name": "Network Observatory"}],
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "creators": [
+    {
+      "name": "Network Observatory"
+    }
+  ],
   "access_right": "open",
   "license": "mit",
-  "keywords": ["network measurement", "Codex", "streaming latency", "macOS", "TCP", "proxy reliability", "DNS over HTTPS", "reproducible research"],
-  "description": "A bilingual collection of nine single-machine studies. Fifteen de-identified tables accompany offline Python analyses of first text latency, route selection, backup paths, transport reuse, TCP bursts, DNS timing, gateway errors, mock routing and dashboard memory. Of 668 eligible model calls, 233 had an SSE data line within two seconds and none had a nonempty text delta that early. Evidence includes historical measurements, aggregates, retrospective replay and a scenario transcription. This release does not establish client connection limits, universal protocol rankings or causal outage probabilities. The burst study extends the case reported in doi:10.5281/zenodo.25651829. Network Observatory is the project pseudonym. OpenAI Codex assisted with processing, programming, checks, figures, drafting and translation. No new traffic experiments were run for this release."
+  "keywords": [
+    "macos",
+    "network-measurement",
+    "codex",
+    "python",
+    "tcp",
+    "dataset",
+    "reproducible-research",
+    "streaming",
+    "latency"
+  ],
+  "description": "The original 15 tables are unchanged. Three additional tables cover 20 paired DNS observations, transfers on eight connections and monitor coverage. The 18 tables contain 17,500 rows of different kinds. Results include historical field and loopback measurements, grouped counts, replay and a mock scenario summary. These observations establish neither a connection ceiling nor a client ranking. Bilingual documentation in English and Chinese. Published under the project pseudonym Network Observatory. OpenAI Codex assisted with preparation, programming, testing and translation. No live experiments were performed for this release."
 }

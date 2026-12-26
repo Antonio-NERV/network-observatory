@@ -14,7 +14,9 @@ STUDIES = Path(__file__).resolve().parent / "studies"
 ROWS = {
     "bursts": {"checks": 516, "peaks": 64, "phases": 3},
     "diagnostics": {"day": 9, "errors": 7},
-    "dns": {"pairs": 64},
+    "dns": {"pairs": 64, "followup": 20},
+    "transfer": {"blocks": 8},
+    "telemetry": {"checks": 18},
     "failover": {"entry": 679, "protocol": 1067},
     "latency": {"capped_pairs": 10, "observations": 1109},
     "monitor": {"footprint": 12},
@@ -46,7 +48,18 @@ EXPECTED = {
         "incidents.A.local_502_attempts": 40,
         "incidents.B.local_502_attempts": 21,
     },
+    "transfer": {
+        "connections": 8, "pairs": 4,
+        "protocols.AnyTLS.last_faster_n": 3, "protocols.Hysteria2.last_faster_n": 4,
+    },
+    "telemetry": {
+        "coverage.fd_missing": 430, "coverage.fd_observed": 0,
+        "coverage.extra_checks_triggered": 0, "validation.reader_fd": 380,
+        "validation.reference_fd": 380, "validation.valid_samples": 7,
+    },
     "dns": {
+        "followup.pooled.n": 20, "followup.pooled.proxy_earlier": 19,
+        "followup.pooled.paired_delta_ms": 132.225,
         "pooled.n": 64,
         "pooled.proxy_earlier": 58,
         "pooled.paired_delta_ms": 105.085,
@@ -164,7 +177,7 @@ def check_study(study):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--json", action="store_true", help="print all nine analysis results")
+    parser.add_argument("--json", action="store_true", help="print all eleven analysis results")
     args = parser.parse_args()
     if ROWS.keys() != EXPECTED.keys():
         raise SystemExit("Study lists disagree.")

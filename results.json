@@ -352,6 +352,52 @@
         "residual_ms": -9.275
       }
     },
+    "followup": {
+      "http_counts": {
+        "200": 4,
+        "401": 4,
+        "403": 4,
+        "404": 8
+      },
+      "pooled": {
+        "n": 20,
+        "paired_delta_ms": 132.225,
+        "proxy_earlier": 19,
+        "residual_ms": -0.26
+      },
+      "target": {
+        "T1": {
+          "n": 4,
+          "paired_delta_ms": 62.7,
+          "proxy_earlier": 3,
+          "residual_ms": -273.345
+        },
+        "T2": {
+          "n": 4,
+          "paired_delta_ms": 135.76,
+          "proxy_earlier": 4,
+          "residual_ms": -50.425
+        },
+        "T3": {
+          "n": 4,
+          "paired_delta_ms": 124.245,
+          "proxy_earlier": 4,
+          "residual_ms": -1.63
+        },
+        "T4": {
+          "n": 4,
+          "paired_delta_ms": 139.505,
+          "proxy_earlier": 4,
+          "residual_ms": 1.93
+        },
+        "T5": {
+          "n": 4,
+          "paired_delta_ms": 222.96,
+          "proxy_earlier": 4,
+          "residual_ms": 74.665
+        }
+      }
+    },
     "http_counts": {
       "200": 16,
       "401": 16,
@@ -1044,5 +1090,89 @@
       27,
       18
     ]
+  },
+  "telemetry": {
+    "coverage": {
+      "alert_rounds": 5,
+      "dns_passes": 29,
+      "extra_checks_triggered": 0,
+      "fd_missing": 430,
+      "fd_observed": 0,
+      "log_connected": 8449,
+      "path_checks": 116,
+      "path_passes": 116,
+      "process_samples": 430,
+      "reconnect_extra_check": 0,
+      "regular_rounds": 24,
+      "rounds": 29,
+      "selected_events": 2,
+      "snapshots": 8451,
+      "snapshots_without_connected_flag": 2,
+      "status499_extra_check": 0
+    },
+    "source": "two_historical_summaries",
+    "validation": {
+      "collection_errors": 0,
+      "fd_read_failures": 0,
+      "paired_count_difference": 0,
+      "peer_fd": 9,
+      "reader_fd": 380,
+      "reference_fd": 380,
+      "self_fd": 3,
+      "separate_display_fd": 387,
+      "valid_samples": 7
+    }
+  },
+  "transfer": {
+    "connections": 8,
+    "pairs": 4,
+    "protocols": {
+      "AnyTLS": {
+        "connections": 4,
+        "last_faster_n": 3,
+        "median_Mbps": {
+          "first": 6.1525,
+          "last": 16.142,
+          "next": 16.524,
+          "train": 31.275
+        },
+        "median_last_minus_first_Mbps": 9.7,
+        "median_ms": {
+          "first": 423.13,
+          "last": 129.935,
+          "next": 127.02,
+          "train": 268.425
+        },
+        "median_ttfb_ms": {
+          "first": 182.8,
+          "last": 126.1,
+          "next": 124.05,
+          "train": 127.0
+        }
+      },
+      "Hysteria2": {
+        "connections": 4,
+        "last_faster_n": 4,
+        "median_Mbps": {
+          "first": 3.34,
+          "last": 12.114,
+          "next": 6.481,
+          "train": 18.885
+        },
+        "median_last_minus_first_Mbps": 8.686,
+        "median_ms": {
+          "first": 627.925,
+          "last": 173.115,
+          "next": 323.6,
+          "train": 444.39
+        },
+        "median_ttfb_ms": {
+          "first": 236.55,
+          "last": 150.25,
+          "next": 196.5,
+          "train": 151.45
+        }
+      }
+    }
   }
 }

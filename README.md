@@ -1,12 +1,14 @@
 # Network Observatory
 
-**English** · [简体中文](README.zh-CN.md) · [Version 1.0.0](https://github.com/Antonio-NERV/network-observatory/releases/tag/v1.0.0) · [Results](results.json) · [Citation](CITATION.cff)
+**English** · [简体中文](README.zh-CN.md) · [Version 1.1.0](https://github.com/Antonio-NERV/network-observatory/releases/tag/v1.1.0) · [Results](results.json) · [Citation](CITATION.cff)
 
-[DOI 10.5281/zenodo.25653143](https://doi.org/10.5281/zenodo.25653143) · [Browse 15 tables on Hugging Face](https://huggingface.co/datasets/Antonio-Nerv/network-observatory)
+[v1.0.0 · DOI 10.5281/zenodo.25653143](https://doi.org/10.5281/zenodo.25653143) · [Browse 18 tables on Hugging Face](https://huggingface.co/datasets/Antonio-Nerv/network-observatory)
 
 **How long does it take to see the first words of an AI response?** In 668 eligible calls, 233 streams produced a data line within two seconds. None delivered nonempty answer text that early. The median gap within a call was **1.811 seconds**. For a useful latency measure, record both events and check whether the stream finishes.
 
-These nine studies follow different parts of the request path on one Mac. Each directory contains a bilingual guide, a field dictionary, de-identified tables and offline Python code. No new network tests were run to prepare this release.
+These eleven studies follow different parts of the request path on one Mac. Each directory contains a bilingual guide, a field dictionary, de-identified tables and offline Python code. No new network tests were run to prepare this release.
+
+**New in v1.1** · All 15 original tables are unchanged. The release adds [20 more DNS pairs](studies/dns/followup.csv), [within-connection transfers](studies/transfer/) and [monitor coverage](studies/telemetry/). In the follow-up, the hostname path returned a response earlier in 19 of 20 pairs. Only four pairs returned HTTP 200. The two DNS batches are analyzed separately.
 
 ![Four comparisons. Arrival by two seconds, recommendation changes, delayed flows and clustered failures by entry group.](figures/overview.svg)
 
@@ -23,6 +25,8 @@ These nine studies follow different parts of the request path on one Mac. Each d
 | [07 · Gateway errors](studies/diagnostics/) | In one incident 9/21 local 502 attempts had an upstream 200 field. In a separate day 12/4,260 HTTP 200 calls had an application error. | Aggregated retry attempts and incomplete timing coverage. |
 | [08 · Magpie routing](studies/routing/) | A local mock kept a stream on A while a subsequent group request finished through B. | Six-step scenario summary. The script checks consistency only. |
 | [09 · Dashboard memory](studies/monitor/) | Hidden LinkScope process footprints totaled 363.16 and 185.21 MiB near 130 seconds. | One run per build. Memory reclamation and process lifetimes can vary. |
+| [10 · Transfer sequence](studies/transfer/) | On 7 of 8 connections the last block had a higher effective rate than the first. | Fixed sequence, shared outer path. |
+| [11 · Monitor coverage](studies/telemetry/) | All 430 process samples lacked exact descriptor counts. A separate paired check read 380 in both tools. | Two summaries cannot estimate long-run alert coverage. |
 
 ### Three numbers with three different units
 
@@ -39,10 +43,10 @@ python3 -B studies/bursts/analyze.py
 python3 -B plot.py
 ```
 
-The first command runs all nine analyses and checks table shapes, counts and selected results. The second prints all results. The third shows one study and its sensitivity analysis. Only the last command rewrites the [overview](figures/overview.svg). [SHA256SUMS](SHA256SUMS) covers the data, analysis scripts, figure and results. The 15 CSV files contain 17,454 rows in different units, including aggregates. Do not combine them into a sample size.
+The first command runs all eleven analyses and checks table shapes, counts and selected results. The second prints all results. The third shows one study and its sensitivity analysis. Only the last command rewrites the [overview](figures/overview.svg). [SHA256SUMS](SHA256SUMS) covers the data, analysis scripts, figure and results. The 18 CSV files contain 17,500 rows in different units, including aggregates. Do not combine them into a sample size.
 
 ## Scope, privacy and reuse
 
 - Calculations can be reproduced from the published tables. Private-log extraction, original clock alignment and live conditions cannot be reconstructed. The findings have not been peer reviewed. Neighbouring observations may share a connection, failure or server.
 - Raw logs, exact wall times, network addresses, subscription links, credentials, request content, profile names and local paths are excluded. Codes are local to each study. Relative timing and rare patterns could still be matched against original records. The publishing accounts are public.
-- [MIT license](LICENSE) for the original code, documentation and released tables. Cite **Network Observatory (2026), Network Observatory: Nine studies of AI streaming and network reliability on macOS, v1.0.0**, with the study and table used. Network Observatory is a project pseudonym. OpenAI Codex assisted with data preparation, code, checks, graphics, writing and translation.
+- [MIT license](LICENSE) for the original code, documentation and released tables. Cite **Network Observatory (2026), Network Observatory: Eleven studies of AI streaming and network reliability on macOS, v1.1.0**, with the study and table used. Network Observatory is a project pseudonym. OpenAI Codex assisted with data preparation, code, checks, graphics, writing and translation.
