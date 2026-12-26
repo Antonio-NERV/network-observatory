@@ -1,0 +1,10 @@
+outcome,gap,count
+api_error,excluded,12
+complete,10to30,67
+complete,ge30,77
+complete,invalid_first,2
+complete,lt10,200
+complete,no_text_timing,3489
+complete,same,412
+not_200,excluded,222
+unknown,excluded,1

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="956" viewBox="0 0 1120 956" role="img" font-family="Arial, Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>Network observations on one Mac · 单机网络观测</title>
+<desc>Four historical summaries with separate denominators. 模型首文本、选线变化、回环延迟和双项通过数分别统计。</desc>
+<rect width="1120" height="956" fill="white"/>
+<text x="40" y="55" font-size="34" fill="#112e42" font-weight="700" text-anchor="start">Network observations on one Mac</text>
+<text x="1080" y="55" font-size="30" fill="#112e42" font-weight="700" text-anchor="end">单机网络观测</text>
+<text x="40" y="94" font-size="21" fill="#446074" font-weight="400" text-anchor="start">Four historical comparisons with separate samples</text>
+<text x="1080" y="94" font-size="20" fill="#446074" font-weight="400" text-anchor="end">四项历史对照，分母分别计算</text>
+<rect x="40" y="118" width="1040.00" height="2" fill="#ccdae4"/>
+<rect x="559" y="146" width="2.00" height="705" fill="#ccdae4"/>
+<rect x="40" y="497" width="1040.00" height="2" fill="#ccdae4"/>
+<text x="40" y="171" font-size="24" fill="#007664" font-weight="700" text-anchor="start">01</text>
+<text x="88" y="171" font-size="24" fill="#112e42" font-weight="700" text-anchor="start">What arrived within two seconds?</text>
+<text x="40" y="205" font-size="20" fill="#446074" font-weight="400" text-anchor="start">两秒内收到什么？同一批有效模型请求</text>
+<text x="40" y="275" font-size="18" fill="#112e42" font-weight="700" text-anchor="start">SSE data  流事件</text>
+<rect x="226" y="260" width="204.00" height="16" fill="#e8eff4"/>
+<rect x="226" y="260" width="71.16" height="16" fill="#006aae"/>
+<text x="520" y="275" font-size="19" fill="#006aae" font-weight="700" text-anchor="end">233/668</text>
+<text x="40" y="343" font-size="18" fill="#112e42" font-weight="700" text-anchor="start">First text  首文本</text>
+<rect x="226" y="328" width="204.00" height="16" fill="#e8eff4"/>
+<text x="520" y="343" font-size="19" fill="#006aae" font-weight="700" text-anchor="end">0/668</text>
+<text x="40" y="420" font-size="20" fill="#006aae" font-weight="700" text-anchor="start">Median event-to-text gap  +1.81 s per call</text>
+<text x="40" y="456" font-size="18" fill="#446074" font-weight="400" text-anchor="start">逐笔间隔中位数 1.81 秒，未测屏幕渲染。</text>
+<text x="600" y="171" font-size="24" fill="#007664" font-weight="700" text-anchor="start">02</text>
+<text x="648" y="171" font-size="24" fill="#112e42" font-weight="700" text-anchor="start">How often did the choice change?</text>
+<text x="600" y="205" font-size="20" fill="#446074" font-weight="400" text-anchor="start">相邻建议发生变化的次数，按段重置</text>
+<text x="600" y="265" font-size="18" fill="#112e42" font-weight="700" text-anchor="start">Fastest  追快</text>
+<rect x="786" y="250" width="204.00" height="16" fill="#e8eff4"/>
+<rect x="786" y="250" width="162.00" height="16" fill="#007664"/>
+<text x="1080" y="265" font-size="19" fill="#007664" font-weight="700" text-anchor="end">81/102</text>
+<text x="600" y="318" font-size="18" fill="#112e42" font-weight="700" text-anchor="start">Composite  综合</text>
+<rect x="786" y="303" width="204.00" height="16" fill="#e8eff4"/>
+<rect x="786" y="303" width="10.00" height="16" fill="#007664"/>
+<text x="1080" y="318" font-size="19" fill="#007664" font-weight="700" text-anchor="end">5/102</text>
+<text x="600" y="371" font-size="18" fill="#112e42" font-weight="700" text-anchor="start">Hold  保留</text>
+<rect x="786" y="356" width="204.00" height="16" fill="#e8eff4"/>
+<rect x="786" y="356" width="2.00" height="16" fill="#007664"/>
+<text x="1080" y="371" font-size="19" fill="#007664" font-weight="700" text-anchor="end">1/102</text>
+<text x="600" y="420" font-size="19" fill="#446074" font-weight="400" text-anchor="start">Web checks replayed offline. No live switching.</text>
+<text x="600" y="456" font-size="18" fill="#446074" font-weight="400" text-anchor="start">网页检查离线回放，未实际切换或测量断流。</text>
+<text x="40" y="552" font-size="24" fill="#007664" font-weight="700" text-anchor="start">03</text>
+<text x="88" y="552" font-size="24" fill="#112e42" font-weight="700" text-anchor="start">Flows taking more than 500 ms</text>
+<text x="40" y="586" font-size="20" fill="#446074" font-weight="400" text-anchor="start">单条回程加延迟后，耗时超过 500 毫秒的流数</text>
+<text x="40" y="648" font-size="18" fill="#112e42" font-weight="700" text-anchor="start">TrustTunnel H2</text>
+<rect x="226" y="633" width="204.00" height="16" fill="#e8eff4"/>
+<rect x="226" y="633" width="204.00" height="16" fill="#ad4315"/>
+<text x="520" y="648" font-size="19" fill="#ad4315" font-weight="700" text-anchor="end">24/24</text>
+<text x="40" y="701" font-size="18" fill="#112e42" font-weight="700" text-anchor="start">AnyTLS</text>
+<rect x="226" y="686" width="204.00" height="16" fill="#e8eff4"/>
+<rect x="226" y="686" width="51.00" height="16" fill="#ad4315"/>
+<text x="520" y="701" font-size="19" fill="#ad4315" font-weight="700" text-anchor="end">6/24</text>
+<text x="40" y="754" font-size="18" fill="#112e42" font-weight="700" text-anchor="start">Shadowsocks 2022</text>
+<rect x="226" y="739" width="204.00" height="16" fill="#e8eff4"/>
+<rect x="226" y="739" width="51.00" height="16" fill="#ad4315"/>
+<text x="520" y="754" font-size="19" fill="#ad4315" font-weight="700" text-anchor="end">6/24</text>
+<text x="40" y="807" font-size="19" fill="#446074" font-weight="400" text-anchor="start">Loopback, +500 ms on one return path. 6 × 4 flows.</text>
+<text x="40" y="843" font-size="18" fill="#446074" font-weight="400" text-anchor="start">单条回程加 500 毫秒，每种模式六批，每批四条。</text>
+<text x="600" y="552" font-size="24" fill="#007664" font-weight="700" text-anchor="start">04</text>
+<text x="648" y="552" font-size="24" fill="#112e42" font-weight="700" text-anchor="start">Dual passes by entry group</text>
+<text x="600" y="586" font-size="20" fill="#446074" font-weight="400" text-anchor="start">同一服务商下两个入口组，每轮双项通过的标签数</text>
+<text x="600" y="642" font-size="17" fill="#446074" font-weight="700" text-anchor="start">Round  轮次</text>
+<text x="757" y="642" font-size="18" fill="#446074" font-weight="700" text-anchor="middle">1</text>
+<text x="807" y="642" font-size="18" fill="#446074" font-weight="700" text-anchor="middle">2</text>
+<text x="857" y="642" font-size="18" fill="#446074" font-weight="700" text-anchor="middle">3</text>
+<text x="907" y="642" font-size="18" fill="#446074" font-weight="700" text-anchor="middle">4</text>
+<text x="957" y="642" font-size="18" fill="#446074" font-weight="700" text-anchor="middle">5</text>
+<text x="1007" y="642" font-size="18" fill="#446074" font-weight="700" text-anchor="middle">6</text>
+<text x="1057" y="642" font-size="18" fill="#446074" font-weight="700" text-anchor="middle">7</text>
+<text x="600" y="690" font-size="19" fill="#112e42" font-weight="700" text-anchor="start">A    n = 31</text>
+<rect x="735" y="665" width="44.00" height="36" fill="#e8eff4"/>
+<text x="757" y="690" font-size="19" fill="#112e42" font-weight="700" text-anchor="middle">27</text>
+<rect x="785" y="665" width="44.00" height="36" fill="#e8eff4"/>
+<text x="807" y="690" font-size="19" fill="#112e42" font-weight="700" text-anchor="middle">27</text>
+<rect x="835" y="665" width="44.00" height="36" fill="#e8eff4"/>
+<text x="857" y="690" font-size="19" fill="#112e42" font-weight="700" text-anchor="middle">28</text>
+<rect x="885" y="665" width="44.00" height="36" fill="#e8eff4"/>
+<text x="907" y="690" font-size="19" fill="#112e42" font-weight="700" text-anchor="middle">26</text>
+<rect x="935" y="665" width="44.00" height="36" fill="#e8eff4"/>
+<text x="957" y="690" font-size="19" fill="#112e42" font-weight="700" text-anchor="middle">26</text>
+<rect x="985" y="665" width="44.00" height="36" fill="#e8eff4"/>
+<text x="1007" y="690" font-size="19" fill="#112e42" font-weight="700" text-anchor="middle">27</text>
+<rect x="1035" y="665" width="44.00" height="36" fill="#ad4315"/>
+<text x="1057" y="690" font-size="19" fill="white" font-weight="700" text-anchor="middle">0</text>
+<text x="600" y="743" font-size="19" fill="#112e42" font-weight="700" text-anchor="start">B    n = 11</text>
+<rect x="735" y="718" width="44.00" height="36" fill="#e8eff4"/>
+<text x="757" y="743" font-size="19" fill="#112e42" font-weight="700" text-anchor="middle">11</text>
+<rect x="785" y="718" width="44.00" height="36" fill="#e8eff4"/>
+<text x="807" y="743" font-size="19" fill="#112e42" font-weight="700" text-anchor="middle">11</text>
+<rect x="835" y="718" width="44.00" height="36" fill="#e8eff4"/>
+<text x="857" y="743" font-size="19" fill="#112e42" font-weight="700" text-anchor="middle">11</text>
+<rect x="885" y="718" width="44.00" height="36" fill="#e8eff4"/>
+<text x="907" y="743" font-size="19" fill="#112e42" font-weight="700" text-anchor="middle">11</text>
+<rect x="935" y="718" width="44.00" height="36" fill="#e8eff4"/>
+<text x="957" y="743" font-size="19" fill="#112e42" font-weight="700" text-anchor="middle">11</text>
+<rect x="985" y="718" width="44.00" height="36" fill="#e8eff4"/>
+<text x="1007" y="743" font-size="19" fill="#112e42" font-weight="700" text-anchor="middle">11</text>
+<rect x="1035" y="718" width="44.00" height="36" fill="#e8eff4"/>
+<text x="1057" y="743" font-size="19" fill="#112e42" font-weight="700" text-anchor="middle">11</text>
+<text x="600" y="807" font-size="19" fill="#446074" font-weight="400" text-anchor="start">Same provider. Top two by size in round 7, post hoc.</text>
+<text x="600" y="843" font-size="18" fill="#446074" font-weight="400" text-anchor="start">事后选取第七轮标签数最多的两组。</text>
+<rect x="40" y="875" width="1040.00" height="2" fill="#ccdae4"/>
+<text x="40" y="922" font-size="18" fill="#446074" font-weight="400" text-anchor="start">Repeated observations can share the same underlying path.</text>
+<text x="1080" y="922" font-size="18" fill="#446074" font-weight="400" text-anchor="end">重复观测可能共用底层路径。</text>
+</svg>

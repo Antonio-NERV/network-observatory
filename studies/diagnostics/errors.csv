@@ -1,0 +1,8 @@
+incident,period,category,upstream_status,count
+A,before,connect,unknown,32
+A,route_second,broken_pipe,unknown,4
+A,subscription_second,connect,unknown,2
+A,subscription_second,no_relay_match,unknown,2
+B,initial,interrupted,200,5
+B,retry,post_eof,unknown,12
+B,route_second,interrupted,200,4

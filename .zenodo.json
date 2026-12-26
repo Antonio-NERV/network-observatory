@@ -1,0 +1,10 @@
+{
+  "title": "Network Observatory: Nine studies of AI streaming and network reliability on macOS",
+  "upload_type": "software",
+  "creators": [{"name": "Network Observatory"}],
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": ["network measurement", "Codex", "streaming latency", "macOS", "TCP", "proxy reliability", "DNS over HTTPS", "reproducible research"],
+  "description": "A bilingual collection of nine single-machine studies. Fifteen de-identified tables accompany offline Python analyses of first text latency, route selection, backup paths, transport reuse, TCP bursts, DNS timing, gateway errors, mock routing and dashboard memory. Of 668 eligible model calls, 233 had an SSE data line within two seconds and none had a nonempty text delta that early. Evidence includes historical measurements, aggregates, retrospective replay and a scenario transcription. This release does not establish client connection limits, universal protocol rankings or causal outage probabilities. The burst study extends the case reported in doi:10.5281/zenodo.25651829. Network Observatory is the project pseudonym. OpenAI Codex assisted with processing, programming, checks, figures, drafting and translation. No new traffic experiments were run for this release."
+}

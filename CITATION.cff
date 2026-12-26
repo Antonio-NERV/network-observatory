@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this version and identify the study and table used."
+title: "Network Observatory: Nine studies of AI streaming and network reliability on macOS"
+type: software
+version: "1.0.0"
+date-released: 2026-12-26
+authors:
+  - name: "Network Observatory"
+repository-code: "https://github.com/Antonio-NERV/network-observatory"
+license: MIT
+keywords:
+  - network measurement
+  - streaming latency
+  - proxy reliability
+  - macOS
+  - Codex
